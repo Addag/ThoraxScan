@@ -51,7 +51,7 @@ const fieldClass = "mt-4 flex flex-col [&>label]:mb-[6px] [&>label]:text-[16px] 
 
 // Mirrors the server check `validatePassword` in lib/auth/types.ts: 8+ characters, a letter and a number.
 const passwordRules = [
-  ["At least 8 characters", (p: string) => p.length >= 8],
+  ["At least 12 characters", (p: string) => p.length >= 12],
   ["A letter", (p: string) => /[a-z]/i.test(p)],
   ["A number", (p: string) => /\d/.test(p)],
 ] as const;
